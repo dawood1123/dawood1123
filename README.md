@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Daud Ahmad</h1>
-<h3 align="center">A keen learner and QA enthusiast from Pakistan</h3>
+<h3 align="center">A dedicated QA professional from Pakistan, passionate about software quality and testing</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=dawood1123&label=Profile%20views&color=0e75b6&style=flat" alt="dawood1123" /> </p>
 
